@@ -46,14 +46,14 @@ A Flutter practice project demonstrating full CRUD operations, Firebase Authenti
 ## 📸 Screenshots
 
 <p align="center">
-  <img src="assets/ss/ss1.png" alt="App UI" width="200"/>
-  <img src="assets/ss/ss2.png" alt="App UI" width="200"/>
-  <img src="assets/ss/ss3.png" alt="App UI" width="200"/>
-  <img src="assets/ss/ss4.png" alt="App UI" width="200"/>
-  <img src="assets/ss/ss5.png" alt="App UI" width="200"/>
-  <img src="assets/ss/ss6.png" alt="App UI" width="200"/>
-  <img src="assets/ss/ss7.png" alt="App UI" width="200"/>
-  <img src="assets/ss/ss8.png" alt="App UI" width="200"/>
-  <img src="assets/ss/ss9.png" alt="App UI" width="200"/>
-  <img src="assets/ss/ss10.png" alt="App UI" width="200"/>
+  <img src="assets/ss/ss01.png" alt="App UI" width="200"/>
+  <img src="assets/ss/ss02.png" alt="App UI" width="200"/>
+  <img src="assets/ss/ss03.png" alt="App UI" width="200"/>
+  <img src="assets/ss/ss04.png" alt="App UI" width="200"/>
+  <img src="assets/ss/ss05.png" alt="App UI" width="200"/>
+  <img src="assets/ss/ss06.png" alt="App UI" width="200"/>
+  <img src="assets/ss/ss07.png" alt="App UI" width="200"/>
+  <img src="assets/ss/ss08.png" alt="App UI" width="200"/>
+  <img src="assets/ss/ss09.png" alt="App UI" width="200"/>
+  <img src="assets/ss/ss010.png" alt="App UI" width="200"/>
 </p>
