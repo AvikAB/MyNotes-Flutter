@@ -28,8 +28,8 @@ class _LoginScreenState extends State<LoginScreen> {
         child: ListView(
           padding: EdgeInsets.all(16),
           children: [
-            SizedBox(height: 25),
-            Image.asset('assets/images/logo.png', height: 150),
+            SizedBox(height: 10),
+            Image.asset('assets/images/logo.png', height: 200),
             TextFormField(
               controller: emailCon,
               decoration: InputDecoration(

@@ -29,8 +29,8 @@ class _RegisterScreenState extends State<RegisterScreen> {
         child: ListView(
           padding: EdgeInsets.all(16),
           children: [
-            SizedBox(height: 25),
-            Image.asset('assets/images/logo.png', height: 130),
+            SizedBox(height: 10),
+            Image.asset('assets/images/logo.png', height: 200),
             TextFormField(
               controller: nameCon,
               decoration: InputDecoration(

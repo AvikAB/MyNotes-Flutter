@@ -26,8 +26,7 @@ class _ForgotPasswordScreenState extends State<ForgotPasswordScreen> {
         child: ListView(
           padding: EdgeInsets.all(16),
           children: [
-            SizedBox(height: 25),
-            Image.asset('assets/images/logo.jpeg', height: 150),
+            Image.asset('assets/images/logo.png', height: 200),
             SizedBox(height: 10),
             TextFormField(
               controller: emailCon,
